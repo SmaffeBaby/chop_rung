@@ -1,0 +1,20 @@
+
+    /*
+    Theme Name: RUNG Security
+    Theme URI: https://example.com/rung
+    Author: Your Name
+    Author URI: https://example.com
+    Description: A custom WordPress theme for RUNG Security.
+    Version: 1.0
+    License: GNU General Public License v2 or later
+    License URI: https://www.gnu.org/licenses/gpl-2.0.html
+    Text Domain: rung-security
+    */
+    body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0; }
+    header { background: #333; color: #fff; padding: 1rem 0; text-align: center; }
+    nav ul { list-style: none; padding: 0; }
+    nav ul li { display: inline; margin: 0 10px; }
+    nav ul li a { color: #fff; text-decoration: none; }
+    section { padding: 2rem; }
+    footer { background: #333; color: #fff; text-align: center; padding: 1rem 0; }
+    
