@@ -35,11 +35,12 @@
     </a>
             <section id="contact hidden">
                 <h2 class="about_chop">Контакты</h2>
-                <p class="about_chop">Москва, Строительный проезд, д. 2, стр. 1</p>
+                <p class="about_chop">г. Москва, Строительный проезд, д. 2, стр. 1, эт. 2, пом. IV, ком. 6;</p>
                 <p>
                 <div style="position:relative;overflow:hidden;"><a href="https://yandex.ru/maps/org/chop_rung/1217683996/?utm_medium=mapframe&utm_source=maps" style="color:#eee;font-size:12px;position:absolute;top:0px;">ЧОП Рунг</a><a href="https://yandex.ru/maps/213/moscow/category/security_company/184105374/?utm_medium=mapframe&utm_source=maps" style="color:#eee;font-size:12px;position:absolute;top:14px;">Охранное предприятие в Москве</a><iframe src="https://yandex.ru/map-widget/v1/org/chop_rung/1217683996/?ll=37.436239%2C55.838021&z=16" width="560" height="400" frameborder="1" allowfullscreen="true" style="position:relative;"></iframe></div>
                 </p>
-                <p class="about_chop"> 8(926)999-91-00</p>
+                <p class="about_chop"> 8(495)999-73-61 <br> 8(999)999-73-61</p>
+                <p>Лицензия действительна до 2028 года</p>
                 <p>ОГРН: 1077761760350</p>
                 <p>ИНН/КПП: 7743664565/773301001</p>
                 <p>&copy; 2024 ООО ЧОП "РУНГ"</p>

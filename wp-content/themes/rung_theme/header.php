@@ -108,7 +108,11 @@
                 margin-top: 30px;
             }
         }
-
+        @media (max-width: 1980px) and (min-width: 769px){
+            nav ul li a {
+                font-size: 22px;
+            }
+        }
 
 
 
@@ -118,7 +122,7 @@
 <header class="header_1 hidden">
     <div>
         <a href="<?php echo site_url(); ?>">
-            <img  class="rung_logo" src="<?php echo get_template_directory_uri(); ?>/image/runglogo 1.svg" alt="Логотип РУНГ">
+            <img class="rung_logo" src="<?php echo get_template_directory_uri(); ?>/image/rungtheme 2.svg" alt="Логотип РУНГ">
         </a>
     </div>
     <nav>
@@ -126,7 +130,7 @@
             <li><a href="#main-card">Главная</a></li>
             <li><a href="#services_id">Услуги</a></li>
             <li><a href="#footer">Контакты</a></li>
-            <a href="tel:+79269999900" class="cta whatsapp whahedder" target="_blank">Связаться в WhatsApp</a>
+            <a href="tel:8(495)999-73-61" class="cta whatsapp whahedder" target="_blank">Связаться в WhatsApp</a>
         </ul>
     </nav>
 </header>

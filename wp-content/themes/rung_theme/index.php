@@ -4,12 +4,18 @@ get_header(); ?>
 
 <section id="about" class="hidden">
     <h2 class="about_chop">
-        Рунг на страже более <span class="highlight">10 лет</span>
+        Рунг на страже более <span class="highlight">10 лет</span><br>
+        Работаем с <span class="highlight">2007 года</span>
     </h2>
     <p class="default_text">Успели поработать с:</p>
 
     <div class="card-carousel" id="main-card">
         <div class="cards">
+            <div class="card">
+                <img src="<?php echo get_template_directory_uri(); ?>/image/amurskayates.png" alt="Объекты Управления Делами Президента России" />
+                <h3 class="about_chop card_main">Охрана Амурской (Свободненской) ТЭС</h3>
+                <p class="default_text main">Реализованном на территории площадью более <span class="highlight">100 га</span> в сложных условиях холмистого рельефа и крайнего севера.</p>
+            </div>
             <div class="card">
                 <img src="<?php echo get_template_directory_uri(); ?>/image/gosgransobstvennost.png" alt="Объекты Управления Делами Президента России" />
                 <h3 class="about_chop card_main"><span class="highlight">Объектами Управления</span> Делами Президента России</h3>
@@ -253,6 +259,40 @@ get_header(); ?>
         <a href="tel:+79269999900" class="cta call">Позвонить по телефону</a>
     </div>
 </section>
+
+<section class="reasons hidden">
+    <h2 class="about_chop">
+        Расчет стоимости осуществляется по стандартам ФКЦ РОС</span>
+    </h2>
+    <div class="cta-buttons">
+        <a target="_blank" href="https://fkc-ros.ru/kalkulyator/" class="cta call sitehref">Перейти на сайт</a>
+    </div>
+    <iframe
+            class="gosiframe"
+            src="https://fkc-ros.ru/kalkulyator/"
+            width="1200"
+            height="600"
+            style="border: none;border-radius: 30px;">
+    </iframe>
+
+    <style>
+        /* Скрыть iframe на мобильных устройствах */
+        @media screen and (max-width: 768px) {
+            .gosiframe {
+                display: none;
+            }
+        }
+    </style>
+</section>
+
+
+
+<style>
+    .sitehref {
+        font-size: 46px;
+    }
+</style>
+
 
 <section class="reasons hidden">
 <h2 class="about_chop">
