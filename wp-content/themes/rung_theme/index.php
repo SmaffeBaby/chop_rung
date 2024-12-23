@@ -4,17 +4,17 @@ get_header(); ?>
 
 <section id="about" class="hidden">
     <h2 class="about_chop">
-        Рунг на страже более <span class="highlight">10 лет</span><br>
+        Рунг на страже более <span class="highlight">17 лет</span><br>
         Работаем с <span class="highlight">2007 года</span>
     </h2>
-    <p class="default_text">Успели поработать с:</p>
+    <p class="default_text kursive">Опыт сотрудничества с такими зкаказчиками, как:</p>
 
     <div class="card-carousel" id="main-card">
         <div class="cards">
             <div class="card">
                 <img src="<?php echo get_template_directory_uri(); ?>/image/amurskayates.png" alt="Объекты Управления Делами Президента России" />
-                <h3 class="about_chop card_main">Охрана Амурской (Свободненской) ТЭС</h3>
-                <p class="default_text main">Реализованном на территории площадью более <span class="highlight">100 га</span> в сложных условиях холмистого рельефа и крайнего севера.</p>
+                <h3 class="about_chop card_main">Охрана Амурской (Свободненской) ТЭС для нужд Амурского ГПЗ</h3>
+                <p class="default_text main">Реализованном на территории площадью более <span class="highlight">100 га</span> в сложных условиях сопок и крайнего севера.</p>
             </div>
             <div class="card">
                 <img src="<?php echo get_template_directory_uri(); ?>/image/gosgransobstvennost.png" alt="Объекты Управления Делами Президента России" />
@@ -74,42 +74,41 @@ get_header(); ?>
         const cardWidth = document.querySelector('.card').offsetWidth + 20; // Ширина карточки + отступы
         const totalCards = document.querySelectorAll('.card').length;
 
-        // Дублирование карточек для бесконечного листания
-        const firstSet = cards.innerHTML; // Сохраняем оригинальный HTML
-        cards.innerHTML += firstSet; // Добавляем в конец
-        cards.innerHTML = firstSet + cards.innerHTML; // Добавляем в начало
+        // Дублирование карточек для бесконечного слайдера
+        const firstSet = cards.innerHTML;
+        cards.innerHTML += firstSet; // Дублируем в конец
+        cards.innerHTML = firstSet + cards.innerHTML; // Дублируем в начало
 
-        // Обновление общего количества карточек
+        // Обновляем общее количество карточек
         const allCards = document.querySelectorAll('.card');
         const totalAllCards = allCards.length;
 
-        // Функции для перелистывания
+        // Перемещение вправо
         function moveNext() {
             currentPosition -= cardWidth;
 
-            // Если дошли до конца, возвращаемся к началу
-            if (Math.abs(currentPosition) >= cardWidth * (totalCards)) {
-                currentPosition = 0; // Сбрасываем позицию
-                cards.style.transition = 'none'; // Убираем анимацию
+            if (Math.abs(currentPosition) >= cardWidth * totalCards) {
+                currentPosition = 0;
+                cards.style.transition = 'none';
                 cards.style.transform = `translateX(${currentPosition}px)`;
                 setTimeout(() => {
-                    cards.style.transition = 'transform 0.5s ease'; // Восстанавливаем анимацию
+                    cards.style.transition = 'transform 0.5s ease';
                 }, 50);
             } else {
                 cards.style.transform = `translateX(${currentPosition}px)`;
             }
         }
 
+        // Перемещение влево
         function movePrev() {
             currentPosition += cardWidth;
 
-            // Если дошли до начала, возвращаемся к концу
             if (currentPosition > 0) {
-                currentPosition = -cardWidth * (totalCards - 1); // Устанавливаем позицию в конец
-                cards.style.transition = 'none'; // Убираем анимацию
+                currentPosition = -cardWidth * (totalCards - 1);
+                cards.style.transition = 'none';
                 cards.style.transform = `translateX(${currentPosition}px)`;
                 setTimeout(() => {
-                    cards.style.transition = 'transform 0.5s ease'; // Восстанавливаем анимацию
+                    cards.style.transition = 'transform 0.5s ease';
                 }, 50);
             } else {
                 cards.style.transform = `translateX(${currentPosition}px)`;
@@ -120,28 +119,25 @@ get_header(); ?>
         prevButton.addEventListener('click', movePrev);
         nextButton.addEventListener('click', moveNext);
 
-        // Добавление сенсорного управления
+        // Сенсорное управление
         let startX = 0;
         let endX = 0;
 
         cards.addEventListener('touchstart', (event) => {
-            startX = event.touches[0].clientX; // Запоминаем начальную позицию
+            startX = event.touches[0].clientX;
         });
 
         cards.addEventListener('touchmove', (event) => {
-            endX = event.touches[0].clientX; // Отслеживаем движение
+            endX = event.touches[0].clientX;
         });
 
         cards.addEventListener('touchend', () => {
             if (startX > endX + 50) {
-                // Сдвиг влево
                 moveNext();
             } else if (startX < endX - 50) {
-                // Сдвиг вправо
                 movePrev();
             }
         });
-
     </script>
 
     <style>
@@ -171,7 +167,7 @@ get_header(); ?>
 <section class="reasons">
     <div class="reason-card hidden">
         <div class="reason-text">
-            <h3>Более 10 лет на страже безопасности</h3>
+            <h3>Более 17 лет на страже безопасности</h3>
             <p>ЧОП "РУНГ" — это компания, где дорожат репутацией. Мы защищаем интересы наших клиентов более 10 лет, обслуживая ключевые объекты государственной важности и частного сектора.</p>
         </div>
         <div class="reason-image">

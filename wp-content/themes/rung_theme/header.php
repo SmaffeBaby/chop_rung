@@ -122,7 +122,7 @@
 <header class="header_1 hidden">
     <div>
         <a href="<?php echo site_url(); ?>">
-            <img class="rung_logo" src="<?php echo get_template_directory_uri(); ?>/image/rungtheme 2.svg" alt="Логотип РУНГ">
+            <img class="rung_logo" src="<?php echo get_template_directory_uri(); ?>/image/rungtheme 2 1.svg" alt="Логотип РУНГ">
         </a>
     </div>
     <nav>
