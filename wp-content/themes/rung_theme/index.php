@@ -7,7 +7,7 @@ get_header(); ?>
         Рунг на страже более <span class="highlight">17 лет</span><br>
         Работаем с <span class="highlight">2007 года</span>
     </h2>
-    <p class="default_text kursive">Опыт сотрудничества с такими зкаказчиками, как:</p>
+    <p class="default_text kursive">Опыт сотрудничества с такими заказчиками, как:</p>
 
     <div class="card-carousel" id="main-card">
         <div class="cards">
@@ -263,13 +263,6 @@ get_header(); ?>
     <div class="cta-buttons">
         <a target="_blank" href="https://fkc-ros.ru/kalkulyator/" class="cta call sitehref">Перейти на сайт</a>
     </div>
-    <iframe
-            class="gosiframe"
-            src="https://fkc-ros.ru/kalkulyator/"
-            width="1200"
-            height="600"
-            style="border: none;border-radius: 30px;">
-    </iframe>
 
     <style>
         /* Скрыть iframe на мобильных устройствах */
